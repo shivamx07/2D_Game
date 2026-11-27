@@ -1,0 +1,6 @@
+{
+  "name": "WAYFARE",
+  "description": "An editorial intercity bus reservation and booking analysis platform with seat selection, printable e-tickets, and fleet analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
